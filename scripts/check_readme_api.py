@@ -17,6 +17,8 @@ import re
 import sys
 from pathlib import Path
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parent.parent
 LIB_RS = ROOT / "contracts" / "sorobanlard" / "src" / "lib.rs"
 README = ROOT / "README.md"
